@@ -32,6 +32,6 @@ sistema (no caso, da calculadora). A partir destes unit tests foram implementado
 
 
 
---- Triangle: Subclass ---
+--- Triangle: Subclass ---  
 Neste segundo exercício, implementou-se a classe Triangle, subclasse de Shape. De maneira semelhante às classes Circle e Square, a classe Triangle possui um construtor que inicializa um objeto Shape e um método calculateArea() que sobrescreve o método da classe pai, para se ajustar a essa nova figura geométrica.   
 Logo, o uso de subclasses pode facilitar a introdução de novas modificações pelo fato de que aumenta o nível de especificidade das classes no software, de modo a melhor se ajustar aos diferentes tipos que queira se representar. Neste caso, a criação das subclasses Circle, Square e Triangle aumentou o nível de especificidade ao representarem três figuras geométricas específicas e a implementar o cálculo de área para cada uma (algo que a superclasse Shape não seria capaz de fazer, pois cada figura possui uma maneira diferente de calcular sua área).
