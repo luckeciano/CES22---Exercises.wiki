@@ -1,6 +1,6 @@
 Welcome to the CES22---Exercises wiki!
 
---- Java Calculator ---
+--- Java Calculator ---  
 Neste projeto, implementou-se uma calculadora com interface com usuário, utilizando desenvolvimento orientado a testes (TDD).
 
 Classes:
