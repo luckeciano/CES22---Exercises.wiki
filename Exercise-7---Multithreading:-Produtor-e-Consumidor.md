@@ -11,56 +11,107 @@ A main, dentro da classe buffer, simula dois produtores e dois consumidores. Esp
 
 
 Produtor #2 : colocou 0
+
 Produtor #2 esperando...
+
 Produtor #1 esperando...
+
 Consumidor #1 consumiu: 0
+
 Consumidor #1 esperando...
+
 Consumidor #2 esperando...
+
 Produtor #1 : colocou 0
+
 Produtor #1 esperando...
+
 Produtor #2 esperando...
+
 Consumidor #2 consumiu: 0
+
 Consumidor #2 esperando...
+
 Consumidor #1 esperando...
+
 Produtor #2 : colocou 1
+
 Produtor #2 esperando...
+
 Produtor #1 esperando...
+
 Consumidor #1 consumiu: 1
+
 Consumidor #2 esperando...
+
 Consumidor #1 concluído!
+
 Produtor #1 : colocou 1
+
 Produtor #1 esperando...
+
 Produtor #2 esperando...
+
 Consumidor #2 consumiu: 1
+
 Consumidor #2 esperando...
+
 Produtor #2 : colocou 2
+
 Produtor #2 esperando...
+
 Produtor #1 esperando...
+
 Consumidor #2 consumiu: 2
+
 Consumidor #2 esperando...
+
 Produtor #1 : colocou 2
+
 Produtor #1 esperando...
+
 Produtor #2 esperando...
+
 Consumidor #2 consumiu: 2
+
 Consumidor #2 esperando...
+
 Produtor #2 : colocou 3
+
 Produtor #2 esperando...
+
 Produtor #1 esperando...
+
 Consumidor #2 consumiu: 3
+
 Consumidor #2 esperando...
+
 Produtor #1 : colocou 3
+
 Produtor #1 esperando...
+
 Produtor #2 esperando...
+
 Consumidor #2 consumiu: 3
+
 Consumidor #2 esperando...
+
 Produtor #2 : colocou 4
+
 Produtor #1 esperando...
+
 Produtor #2 concluido!
+
 Consumidor #2 consumiu: 4
+
 Consumidor #2 esperando...
+
 Produtor #1 : colocou 4
+
 Produtor #1 concluido!
+
 Consumidor #2 consumiu: 4
+
 Consumidor #2 concluído!
 
 Observe, por fim, que esta saída não é a única possível. Na verdade, cada execução do projeto pode resultar em uma saída diferente. Isso ocorre pelo fato de que as threads são chamadas de maneira aleatória em Java. Quando o método wait() na classe Buffer é executado, a Thread que está acessando ele fica em estado de espera. Quando o método notifyAll() é chamado, TODAS as Thread que estão em espera são acordadas e executadas.
