@@ -1,5 +1,7 @@
 Este é o wiki do exercício 5: Proxy Application.
 
+Vídeo explicativo: https://youtu.be/KzXk2Bkn1ZU
+
 Neste exercício, foi requisitado a implementação de um serviço proxy que estabelecesse a comunicação entre um cliente (que envia uma requisição URL) e o servidor web (que, como resposta a requisição do cliente, envia uma página HTML). Logo, o Proxy é responsável por intermediar essa comunicação entre o cliente e o servidor web, estabelecendo a conexão e enviando dados tanto do cliente para o servidor (requisição) como do servidor para o cliente (resposta via página HTML).
 
 Para isto, criou-se a classe WebRetriever, que possui como atributos, um Socket (para estabelecer um canal de comunicação servidor-cliente), OutputStream/InputStream, para leitura/impressão de dados do servidor e uma String webServer, cujo propósito é guardar o identificador do servidor web.
