@@ -1,6 +1,6 @@
 Exercício 6: Interface Gráfica da Calculadora
 
-Explicação do projeto no Youtube: https://www.youtube.com/watch?v=uSNzAeqo_EY
+Explicação do projeto no Youtube: https://youtu.be/h-bezVadOiU
 
 Neste projeto, desenvolveu-se a interface de usuário da calculadora. Utilizou-se o Java Swing - pacote com classes em Java
 para implementação de interface gráfica.
