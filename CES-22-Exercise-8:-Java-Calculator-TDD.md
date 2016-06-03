@@ -13,9 +13,14 @@ Em CES22--Exercises/Java Calculator/TDD - Java Calculator, encontra-se uma séri
 Basicamente, este desenvolvimento segue a seguinte linha:
 
 1) Com os requisitos elicitados, desenha-se uma pequena arquitetura, flexível e simples que, ao ser implementada, atende a estes requisitos;
+
 2) A partir desta arquitetura, cria-se o protótipo da classe e dos métodos da solução;
+
 3) Para cada método prototipado, gera-se um caso de teste que deve ser atendido para que este método funcione corretamente;
+
 4) Neste momento, ao executar os testes, NENHUM deve passar ("Barra Vermelha");
+
 5) Implementam-se os métodos de maneira gradual; o método será considerado desenvolvido quando passar por todos os casos de testes que o afeta;
+
 6) Ao final, todos os métodos estarão implementados e, por conseguinte, todos os testes passarão ("Barra Verde"). Aqui, os requisitos são considerados atendidos - seu requisito foi cumprido.
 
