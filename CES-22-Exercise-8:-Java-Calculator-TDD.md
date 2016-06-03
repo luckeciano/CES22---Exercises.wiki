@@ -24,3 +24,4 @@ Basicamente, este desenvolvimento segue a seguinte linha:
 
 6) Ao final, todos os métodos estarão implementados e, por conseguinte, todos os testes passarão ("Barra Verde"). Aqui, os requisitos são considerados atendidos - seu requisito foi cumprido.
 
+O desenvolvimento orientado por testes é bastante vantajoso e se trata de uma prática ágil de Extreme Programming (XP). Softwares desenvolvidos por TDD costumam ter maior qualidade e menor quantidade de bugs - o que justifica sua tendência no mercado de desenvolvimento de software.
