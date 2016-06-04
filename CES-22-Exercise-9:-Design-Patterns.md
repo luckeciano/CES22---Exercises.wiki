@@ -18,4 +18,6 @@ Como estatística, foram implementadas 16 Classes (sendo 3 classes de testes de 
 O uso de design patterns tornou o software bem mais flexível a mudanças. Isto é extremamente importante para grandes projetos de software, garantindo escalabilidade e um alto nível de modularização de seus componentes.
 
 O esquema abaixo mostra a diagramação em UML das classes do projeto, bem como referência para cada padrão de projeto utilizado.
+
+
  ![Diagrama UML](blob:https%3A//mail.google.com/02d3466d-f6ed-44a8-923d-b317e5f4b7e5)
