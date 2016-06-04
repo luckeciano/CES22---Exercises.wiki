@@ -20,4 +20,4 @@ O uso de design patterns tornou o software bem mais flexível a mudanças. Isto 
 O esquema abaixo mostra a diagramação em UML das classes do projeto, bem como referência para cada padrão de projeto utilizado.
 
 
- ![Diagrama UML](blob:https%3A//mail.google.com/02d3466d-f6ed-44a8-923d-b317e5f4b7e5)
+![Diagrama UML](http://tinypic.com/view.php?pic=nqwk1w&s=9)
