@@ -1,3 +1,6 @@
+Vídeo de explicação no Youtube: https://www.youtube.com/watch?v=s2LmP9cixK0
+
+
 O Exercício 9 tem como requisito a implementação, em um projeto genérico, de três modelos de Padrões de Projeto. Neste projeto, desenvolveu-se um modelador de Robô com o uso de Bridge, Factory e Mediator.
 
 Um modelador de Robô consiste em uma abstração para a criação de um robô físico. Em outras palavras, este projeto criará as partes do corpo de um robô específico a partir das suas medidas reais. 
