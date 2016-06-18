@@ -1,3 +1,6 @@
+Vídeo de explicação no Youtube: https://www.youtube.com/watch?v=h6fy61pG36s
+
+
 --- Java Calculator ---
 Neste projeto, implementou-se uma calculadora com interface com usuário, utilizando desenvolvimento orientado a testes (TDD).
 
